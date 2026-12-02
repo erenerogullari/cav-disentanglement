@@ -230,3 +230,6 @@ To enable or customize them, adjust the localization/heatmap settings in the rel
 
 ## Alternative: Jupyter Notebook
 Alternatively, one can go over the content in `cav_disentanglement.ipynb` to get an overview of the method without running the scripts.
+
+
+_This project has received funding from the European Union's Horizon Europe research and innovation programme under Grant Agreement No 101189689._
